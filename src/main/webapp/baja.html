@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Baja</title> 
+  <link rel="stylesheet" href="estilos.css" type="text/css"/>
+</head>
+<body>
+	 <header>
+  	<table>
+  		<tr>
+  			<td><img src="logo.png"></img></td>
+  			<td><h1>Gestión Hospitalaria</h1></td> 
+  		</tr>
+  	</table>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="alta.html">Alta</a>
+    <a href="baja.html">Baja</a>
+    <a href="consulta.html">Consulta</a>
+  </nav>
+
+  <section>
+  	<h1>Baja</h1>
+	<form name="formulario" action="baja.html" method="POST">
+		<select>
+			<option value="paciente1">Marta González Luque</option>
+			<option value="paciente2">Lua Ballesteros González</option>
+			<option value="paciente3">Marta Cortés Piquer</option>
+			<option value="paciente4">Irati Rivas Bonilla</option>
+		</select>
+	 	<input type="submit" name="enviar" value="submit" onClick="return validar();">
+	</form>
+  </section>
+  <footer>
+ 	<p>
+ 		Marta González Luque | Enviar email a <a href="mailto:marta.gonluque@alumnos.upm.es">marta.gonluque@alumnos.upm.es</a>
+ 	</p>
+ </footer>
+</body> 
+</html>

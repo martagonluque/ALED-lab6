@@ -1,0 +1,49 @@
+@charset "UTF-8";
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font: 16px Georgia, serif;
+}
+header{
+	background: #F7FDFF;
+    border: 1.5px solid #00759E;
+    padding: 1.1%;
+    margin-bottom: 1px;
+	color:  #00759E;
+}
+nav, section {
+    background: #F7FDFF;
+    border: 1.5px solid #00759E;
+    padding: 1.1%;
+    margin-bottom: 1px;
+    color: black;
+}
+section h1 {
+  color:  #00759E;
+}
+footer {
+    background: rgb(1, 118, 163);
+    text-align: center;
+    border: 1.5px solid #00759E;
+  	padding: 1.1%;
+  	color: #ffffff;
+}
+footer a {
+    margin: 0 10px 0 0;
+    color: #F7FDFF;
+}
+
+@media (max-width: 600px) {
+
+  header {
+    display: none;
+  }
+
+  footer {
+    display: none;
+  }
+
+}
